@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandcamp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!------------------- HEADER ------------------------->
+    <header>
+        <div class="header-top">
+            <a 
+             class="logo">Bandcamp</a>
+            <div class="search-bar">
+                <input type="text" placeholder=" Search and Discover music ">
+
+            </div>
+            <div class="header-actions">
+                <span class="btn-signup">Sign up</span>
+                <a class="btn-login">Log in</a>
+            </div>
+        </div>
+        <nav class="subnav">
+            <div class="subnav-inner">
+                <a class="active">Digital music</a>
+                <a>Vinyl</a>
+                <a>Compact discs</a>
+                <a>Cassettes</a>
+                <a>T-shirts</a>
+                <a>Gift cards</a>
+                <a>Editorial</a>
+                <a>Radio</a>
+                <a>Clubs</a>
+            </div>
+        </nav>
+        <!-- HERO STAT -->
+        <div class="hero-stat">
+            <h1>Fans have paid artists <strong>$1.72 billion</strong> using Bandcamp, and yesterday alone bought
+                <strong>72,289 records.</strong>
+            </h1>
+        </div>
+    </header>
+    <!-------------------- MAIN ------------------------>
+    <main>
+
+
+        <div class="sec-header">
+            <h2 class="sec-title">Bandcamp Daily</h2>
+            <a class="sec-link">Explore more editorial →</a>
+        </div>
+        <p style="font-size:14px;color:var(--muted);margin-bottom:20px">Read articles on the latest releases, learn
+            about niche genres, and explore global music scenes.</p>
+
+        <div class="editorial-grid" style="margin-bottom:48px">
+            <div class="ed-featured">
+                <a>
+                    <img src="https://f4.bcbits.com/img/0044676270_0" alt="Prog Is a State of Mind">
+                </a>
+                <p class="ed-date">May 4, 2026</p>
+                <a class="ed-title" style="display:block">Prog Is a State of Mind #1</a>
+                <p class="ed-desc">The first installment of our bi-monthly prog column has arrived.</p>
+                <p class="ed-by">by Jim Allen</p>
+            </div>
+            <div class="ed-side">
+                <div class="ed-side-item">
+                    <a><img src="https://f4.bcbits.com/img/0044623553_170.jpg" alt="Best Latin Music"></a>
+                    <div>
+                        <a class="ed-title" style="display:block">The Best Latin Music on Bandcamp, April
+                            2026</a>
+                    </div>
+                </div>
+                <div class="ed-side-item">
+                    <a><img src="https://f4.bcbits.com/img/0044623420_170.jpg" alt="Judas Priest"></a>
+                    <div>
+                        <a class="ed-title" style="display:block">Judas Priest's "Sad Wings of Destiny" Turns
+                            50</a>
+                    </div>
+                </div>
+                <div class="ed-side-item">
+                    <a><img src="https://f4.bcbits.com/img/0044599374_170.jpg" alt="Cyrus Moussavi"></a>
+                    <div>
+                        <a class="ed-title" style="display:block">Big Ups: Cyrus Moussavi of Mississippi
+                            Records Spotlights Iranian Music He Loves</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <div class="radio-section">
+            <div class="sec-header">
+                <h2 class="sec-title">Bandcamp Radio</h2>
+                <a class="sec-link">View all shows →</a>
+            </div>
+            <p class="sec-desc">Tune in weekly to hear new music and artist interviews.</p>
+            <div class="radio-grid">
+                <div class="radio-card">
+                    <div class="radio-img">
+                        <img src="https://f4.bcbits.com/img/0045203314_4x3t_500.webp" alt="">
+                        <div class="play-btn"></div>
+                    </div>
+                    <p class="radio-num">Episode 342</p>
+                    <p class="radio-title">Weekly Radio Show</p>
+                    <p class="radio-sub">New music + artist interview</p>
+                </div>
+                <div class="radio-card">
+                    <div class="radio-img">
+                        <img src="https://f4.bcbits.com/img/0045220559_4x3t_500.webp" alt="">
+                        <div class="play-btn"></div>
+                    </div>
+                    <p class="radio-num">Episode 341</p>
+                    <p class="radio-title">Electronic Currents</p>
+                    <p class="radio-sub">Deep cuts & ambient sessions</p>
+                </div>
+                <div class="radio-card">
+                    <div class="radio-img">
+                        <img src="https://f4.bcbits.com/img/0045208507_4x3t_500.webp" alt="">
+                        <div class="play-btn"></div>
+                    </div>
+                    <p class="radio-num">Episode 340</p>
+                    <p class="radio-title">Metal Assault</p>
+                    <p class="radio-sub">Heavy, harder, loudest</p>
+                </div>
+                <div class="radio-card">
+                    <div class="radio-img">
+                        <img src="https://f4.bcbits.com/img/0044767720_4x3t_500.webp" alt="">
+                        <div class="play-btn"></div>
+                    </div>
+                    <p class="radio-num">Episode 339</p>
+                    <p class="radio-title">Roots & Routes</p>
+                    <p class="radio-sub">Folk, country, Americana</p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+
+        <div class="sec-header">
+            <h2 class="sec-title">New and Notable</h2>
+            <a class="sec-link">Explore more →</a>
+        </div>
+        <p style="font-size:14px;margin-bottom:20px">The latest music releases, hand-selected by the
+            Bandcamp editorial team.</p>
+
+        <div class="albums-grid" style="margin-bottom:36px">
+            <div class="album-card">
+                <div class="album-art">
+                    <img src="https://f4.bcbits.com/img/a3984768752_2.jpg" alt="">
+                    <div class="play-btn"></div>
+                </div>
+                <p class="album-artist">Floating Points</p>
+                <p class="album-title">Cascade</p>
+                <span class="album-genre">electronic</span>
+            </div>
+            <div class="album-card">
+                <div class="album-art">
+                    <img src="https://f4.bcbits.com/img/a1455929422_2.jpg" alt="">
+                    <div class="play-btn"></div>
+                </div>
+                <p class="album-artist">Julia Holter</p>
+                <p class="album-title">Something in the Room She Moves</p>
+                <span class="album-genre">experimental</span>
+            </div>
+            <div class="album-card">
+                <div class="album-art">
+                    <img src="https://f4.bcbits.com/img/a1588037425_2.jpg" alt="">
+                    <div class="play-btn"></div>
+                </div>
+                <p class="album-artist">Mdou Moctar</p>
+                <p class="album-title">Funeral for Justice</p>
+                <span class="album-genre">rock</span>
+            </div>
+            <div class="album-card">
+                <div class="album-art">
+                    <img src="https://f4.bcbits.com/img/a1879173572_2.jpg" alt="">
+                    <div class="play-btn"></div>
+                </div>
+                <p class="album-artist">Lana Del Rey</p>
+                <p class="album-title">Did You Know That There's a Tunnel Under Ocean Blvd</p>
+                <span class="album-genre">pop</span>
+            </div>
+            <div class="album-card">
+                <div class="album-art">
+                    <img src="https://f4.bcbits.com/img/a1455929422_2.jpg" alt="">
+                    <div class="play-btn"></div>
+                </div>
+                <p class="album-artist">billy woods</p>
+                <p class="album-title">Maps</p>
+                <span class="album-genre">hip-hop/rap</span>
+            </div>
+
+        </div>
+
+        <hr class="section-divider">
+
+
+        <div class="sec-header">
+            <h2 class="sec-title">Album of the Day</h2>
+            <a class="sec-link">View more albums →</a>
+        </div>
+        <p style="font-size:14px;margin-bottom:20px">A deeper dive on an album we love.</p>
+
+        <div class="aotd">
+            <div class="album-art aotd-art" style="width:180px;height:180px;border-radius:3px;">
+                <img src="https://f4.bcbits.com/img/a0604052689_2.jpg" alt="">
+            </div>
+            <div>
+                <p class="aotd-badge">★ Album of the Day</p>
+                <p class="aotd-title">Cascade</p>
+                <p class="aotd-artist">Floating Points</p>
+                <p class="aotd-desc">An odyssey through layered synthesizers and broken rhythms, Cascade finds the
+                    producer in peak form — restless, searching, and utterly singular. From crystalline opener to
+                    beatless closer, this is music that rewards patience and repays every listen.</p>
+                <button class="btn-buy">Buy Now</button>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+
+        <div class="tags-section">
+            <div class="sec-header">
+                <h2 class="sec-title">Discover music by genre and location</h2>
+                <a  class="sec-link">Explore more genres →</a>
+            </div>
+            <p style="font-size:14px;margin-bottom:20px">Dig into genres, sub-genres and scenes from
+                around the world.</p>
+
+            <div class="tags-group">
+                <p class="tags-group-label">Genres</p>
+                <div class="tags-row">
+                    <a class="tag">electronic</a>
+                    <a class="tag">experimental</a>
+                    <a class="tag">alternative</a>
+                    <a class="tag">rock</a>
+                    <a class="tag">ambient</a>
+                    <a class="tag">hip-hop/rap</a>
+                    <a class="tag">metal</a>
+                    <a class="tag">punk</a>
+                    <a class="tag">techno</a>
+                    <a class="tag">noise</a>
+                    <a class="tag">indie</a>
+                    <a class="tag">jazz</a>
+                    <a class="tag">instrumental</a>
+                    <a class="tag">folk</a>
+                    <a class="tag">pop</a>
+                    <a class="tag">funk</a>
+                    <a class="tag">post-rock</a>
+                </div>
+            </div>
+
+            <div class="tags-group" style="margin-top:16px">
+                <p class="tags-group-label">Sub-genres</p>
+                <div class="tags-row">
+                    <a  class="tag">house</a>
+                    <a class="tag">lo-fi</a>
+                    <a class="tag">indie pop</a>
+                    <a class="tag">shoegaze</a>
+                    <a class="tag">synthwave</a>
+                    <a class="tag">underground hip hop</a>
+                    <a class="tag">dream pop</a>
+                    <a class="tag">breakcore</a>
+                    <a class="tag">bedroom pop</a>
+                    <a class="tag">ambient + field recordings</a>
+                    <a class="tag">beat tape</a>
+                    <a class="tag">afrobeats</a>
+                    <a class="tag">future funk</a>
+                    <a class="tag">broken beat</a>
+                </div>
+            </div>
+
+            <div class="tags-group" style="margin-top:16px">
+                <p class="tags-group-label">Cities & Regions</p>
+                <div class="tags-row">
+                    <a class="tag location">Los Angeles</a>
+                    <a class="tag location">Berlin</a>
+                    <a class="tag location">Paris</a>
+                    <a class="tag location">Tokyo</a>
+                    <a class="tag location">San Francisco</a>
+                    <a class="tag location">Detroit</a>
+                    <a class="tag location">São Paulo</a>
+                    <a class="tag location">Hamburg</a>
+                    <a class="tag location">Lisbon</a>
+                    <a class="tag location">Singapore</a>
+                    <a class="tag location">Buenos Aires</a>
+                    <a class="tag location">Barcelona</a>
+                    <a class="tag location">Vietnam</a>
+                    <a class="tag location">Mexico City</a>
+                    <a class="tag location">Lima</a>
+                    <a class="tag location">Egypt</a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+
+        <div class="sec-header">
+            <h2 class="sec-title">Discover merch</h2>
+        </div>
+        <div class="merch-cats" style="margin-bottom:60px">
+            <a class="merch-cat">
+                <div class="merch-icon">🎵</div>
+                <p class="merch-label">Vinyl</p>
+            </a>
+            <a class="merch-cat">
+                <div class="merch-icon">💿</div>
+                <p class="merch-label">CDs</p>
+            </a>
+            <a class="merch-cat">
+                <div class="merch-icon">📼</div>
+                <p class="merch-label">Cassettes</p>
+            </a>
+            <a class="merch-cat">
+                <div class="merch-icon">👕</div>
+                <p class="merch-label">T-Shirts</p>
+            </a>
+        </div>
+
+    </main>
+
+    <!---------------------- FOOTER ------------------------->
+    <footer>
+        <div class="footer-inner">
+            <p class="footer-logo">Bandcamp</p>
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a>About</a></li>
+                        <li><a>Jobs</a></li>
+                        <li><a>Press</a></li>
+                        <li><a>Buttons / Logos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Discover</h4>
+                    <ul>
+                        <li><a>Bandcamp Daily</a></li>
+                        <li><a>Gift Cards</a></li>
+                        <li><a>Bandcamp Merch</a></li>
+                        <li><a>Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Artists & Labels</h4>
+                    <ul>
+                        <li><a>Bandcamp for Artists</a></li>
+                        <li><a>Bandcamp for Fans</a></li>
+                        <li><a>Bandcamp for Labels</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Apps</h4>
+                    <ul>
+                        <li><a>Android</a></li>
+                        <li><a>iOS</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <a>Facebook</a>
+                <a>Instagram</a>
+                <a>TikTok</a>
+                <a>Twitter</a>
+            </div>
+
+            <div class="footer-legal">
+                <a>Acceptable Use & Moderation Policy</a>
+                <a>Fair Trade Music Policy</a>
+                <a>Copyright</a>
+                <a>Privacy</a>
+                <a>Terms of Use</a>
+                <a>Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
